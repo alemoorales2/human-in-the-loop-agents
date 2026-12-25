@@ -1,0 +1,275 @@
+{
+  "1": {
+    "entrada": "Hello, my name is Oliver Bennett. I ordered a Contoso X200 laptop on 2 December (order CE-48213) and it arrived yesterday with a cracked screen. Please call me on 07700 900123 or write to oliver.bennett@example.com. My delivery address is 14 Baker Lane, Manchester M1 4BT.",
+    "resultado": {
+      "idioma": {
+        "nombre": "English",
+        "codigo": "en",
+        "confianza": 1.0
+      },
+      "entidades": [
+        {
+          "texto": "Oliver Bennett",
+          "categoria": "Person",
+          "subcategoria": null,
+          "confianza": 1.0
+        },
+        {
+          "texto": "Contoso X200 laptop",
+          "categoria": "Product",
+          "subcategoria": null,
+          "confianza": 0.97
+        },
+        {
+          "texto": "2 December",
+          "categoria": "DateTime",
+          "subcategoria": "Date",
+          "confianza": 1.0
+        },
+        {
+          "texto": "48213",
+          "categoria": "Quantity",
+          "subcategoria": "Number",
+          "confianza": 0.8
+        },
+        {
+          "texto": "yesterday",
+          "categoria": "DateTime",
+          "subcategoria": "Date",
+          "confianza": 0.99
+        },
+        {
+          "texto": "07700 900123",
+          "categoria": "PhoneNumber",
+          "subcategoria": null,
+          "confianza": 1.0
+        },
+        {
+          "texto": "oliver.bennett@example.com",
+          "categoria": "Email",
+          "subcategoria": null,
+          "confianza": 0.8
+        },
+        {
+          "texto": "14 Baker Lane, Manchester M1 4BT",
+          "categoria": "Address",
+          "subcategoria": null,
+          "confianza": 1.0
+        }
+      ],
+      "pii": [
+        {
+          "texto": "Oliver Bennett",
+          "categoria": "Person",
+          "subcategoria": null,
+          "confianza": 1.0
+        },
+        {
+          "texto": "07700 900123",
+          "categoria": "PhoneNumber",
+          "subcategoria": null,
+          "confianza": 1.0
+        },
+        {
+          "texto": "oliver.bennett@example.com",
+          "categoria": "Email",
+          "subcategoria": null,
+          "confianza": 0.8
+        },
+        {
+          "texto": "14 Baker Lane, Manchester M1 4BT",
+          "categoria": "Address",
+          "subcategoria": null,
+          "confianza": 1.0
+        }
+      ],
+      "texto_anonimizado": "Hello, my name is **************. I ordered a Contoso X200 laptop on 2 December (order CE-48213) and it arrived yesterday with a cracked screen. Please call me on ************ or write to **************************. My delivery address is ********************************."
+    },
+    "pii_sin_filtro": [
+      {
+        "texto": "Oliver Bennett",
+        "categoria": "Person",
+        "subcategoria": null,
+        "confianza": 1.0
+      },
+      {
+        "texto": "2 December",
+        "categoria": "DateTime",
+        "subcategoria": "Date",
+        "confianza": 1.0
+      },
+      {
+        "texto": "yesterday",
+        "categoria": "DateTime",
+        "subcategoria": "Date",
+        "confianza": 0.99
+      },
+      {
+        "texto": "07700 900123",
+        "categoria": "PhoneNumber",
+        "subcategoria": null,
+        "confianza": 1.0
+      },
+      {
+        "texto": "oliver.bennett@example.com",
+        "categoria": "Email",
+        "subcategoria": null,
+        "confianza": 0.8
+      },
+      {
+        "texto": "14 Baker Lane, Manchester M1 4BT",
+        "categoria": "Address",
+        "subcategoria": null,
+        "confianza": 1.0
+      }
+    ],
+    "superada": true
+  },
+  "2": {
+    "entrada": {
+      "fichero": "mensaje_cliente_fr.wav",
+      "voz_say": "Thomas",
+      "guion": "Bonjour, je m'appelle Camille Laurent. J'ai reçu hier la commande CE-50342, mais le casque sans fil ne s'allume pas. Est-ce que je peux l'échanger ? Vous pouvez me rappeler au 06 12 34 56 78. Merci beaucoup."
+    },
+    "resultado": {
+      "voz_a_texto": {
+        "texto": "Bonjour, je m'appelle Camille Laurent, j'ai reçu hier la commande CE 50342 mais le casque sans fil ne s'allume pas. Est-ce que je peux l'échanger ? Vous pouvez me rappeler au 0612345678. Merci beaucoup.",
+        "idioma": "fr-FR",
+        "confianza_minima": 0.93,
+        "frases": [
+          {
+            "texto": "Bonjour, je m'appelle Camille Laurent, j'ai reçu hier la commande CE 50342 mais le casque sans fil ne s'allume pas. Est-ce que je peux l'échanger ? Vous pouvez me rappeler au 0612345678. Merci beaucoup.",
+            "idioma": "fr-FR",
+            "confianza": 0.93
+          }
+        ],
+        "duracion_s": 17.4
+      },
+      "analisis": {
+        "idioma": {
+          "nombre": "French",
+          "codigo": "fr",
+          "confianza": 1.0
+        },
+        "entidades": [
+          {
+            "texto": "Camille Laurent",
+            "categoria": "Person",
+            "subcategoria": null,
+            "confianza": 1.0
+          },
+          {
+            "texto": "hier",
+            "categoria": "DateTime",
+            "subcategoria": "Date",
+            "confianza": 0.58
+          },
+          {
+            "texto": "50342",
+            "categoria": "Quantity",
+            "subcategoria": "Number",
+            "confianza": 0.8
+          },
+          {
+            "texto": "casque sans fil",
+            "categoria": "Product",
+            "subcategoria": null,
+            "confianza": 0.67
+          },
+          {
+            "texto": "0612345678",
+            "categoria": "PhoneNumber",
+            "subcategoria": null,
+            "confianza": 0.99
+          }
+        ],
+        "pii": [
+          {
+            "texto": "Camille Laurent",
+            "categoria": "Person",
+            "subcategoria": null,
+            "confianza": 1.0
+          },
+          {
+            "texto": "0612345678",
+            "categoria": "PhoneNumber",
+            "subcategoria": null,
+            "confianza": 0.99
+          }
+        ],
+        "texto_anonimizado": "Bonjour, je m'appelle ***************, j'ai reçu hier la commande CE 50342 mais le casque sans fil ne s'allume pas. Est-ce que je peux l'échanger ? Vous pouvez me rappeler au **********. Merci beaucoup."
+      },
+      "pedido": "CE-50342",
+      "traduccion_equipo": {
+        "texto": "Hola, me llamo ***************, recibí el pedido CE 50342 ayer pero los auriculares inalámbricos no se encienden. ¿Puedo cambiarlos? ¿Puedes llamarme de vuelta en **********? Muchas gracias.",
+        "origen": "fr",
+        "confianza_origen": null,
+        "destino": "es",
+        "calidad": {
+          "retrotraduccion": "Bonjour, je m’appelle ***************, j’ai reçu la commande CE 50342 hier mais les écouteurs sans fil ne s’allument pas. Puis-je les changer ? Pouvez-vous me rappeler à ********** ? Merci beaucoup.",
+          "chrf_retrotraduccion": 0.62,
+          "datos_clave": [
+            "50342"
+          ],
+          "datos_perdidos": []
+        }
+      }
+    },
+    "wer_bruto": 0.132,
+    "wer_normalizado": 0.0,
+    "superada": true
+  },
+  "3": {
+    "entrada": "Hola, Camille. Sentimos que los auriculares del pedido CE-50342 no se enciendan. Puede cambiarlos sin coste durante los 30 días siguientes a la entrega. Le hemos enviado por correo una etiqueta de devolución y recibirá unos auriculares nuevos en un plazo de 3 a 5 días laborables.",
+    "resultado": {
+      "respuesta": {
+        "es": "Hola, Camille. Sentimos que los auriculares del pedido CE-50342 no se enciendan. Puede cambiarlos sin coste durante los 30 días siguientes a la entrega. Le hemos enviado por correo una etiqueta de devolución y recibirá unos auriculares nuevos en un plazo de 3 a 5 días laborables.",
+        "cliente": "Bonjour, Camille. Nous sommes désolés que les écouteurs pour la commande CE-50342 ne s’allument pas. Vous pouvez les échanger gratuitement dans les 30 jours suivant la livraison. Nous vous avons envoyé une étiquette de retour par courrier et vous recevrez de nouveaux casques dans un délai de 3 à 5 jours ouvrables.",
+        "calidad": {
+          "retrotraduccion": "Hola, Camille. Lamentamos que los auriculares para el pedido CE-50342 no se enciendan. Puedes cambiarlos gratis en un plazo de 30 días desde la entrega. Te hemos enviado una etiqueta de devolución por correo y recibirás auriculares nuevos en un plazo de 3 a 5 días laborables.",
+          "chrf_retrotraduccion": 0.76,
+          "datos_clave": [
+            "CE-50342",
+            "30",
+            "3",
+            "5"
+          ],
+          "datos_perdidos": []
+        }
+      },
+      "texto_a_voz": {
+        "locale": "fr-FR",
+        "voz": "fr-FR-DeniseNeural",
+        "voces_disponibles": 31,
+        "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"fr-FR\"><voice name=\"fr-FR-DeniseNeural\"><prosody rate=\"-5%\">Bonjour, Camille. Nous sommes désolés que les écouteurs pour la commande CE-50342 ne s’allument pas. Vous pouvez les échanger gratuitement dans les 30 jours suivant la livraison. Nous vous avons envoyé une étiquette de retour par courrier et vous recevrez de nouveaux casques dans un délai de 3 à 5 jours ouvrables.</prosody></voice></speak>",
+        "fichero": "resultados/audio/respuesta_prueba3_fr.wav",
+        "duracion_s": 21.5,
+        "bytes": 1033390,
+        "transcripcion": "Bonjour Camille. Nous sommes désolés que les écouteurs pour la commande CE 50342 ne s'allument pas. Vous pouvez les échanger gratuitement dans les 30 jours suivants la livraison. Nous vous avons envoyé une étiquette de retour par courrier et vous recevrez de nouveaux casques dans un délai de 3 à 5 jours ouvrables.",
+        "wer": 0.019
+      }
+    },
+    "superada": true
+  },
+  "4": {
+    "entrada": "Guten Tag, ich habe am 5. Dezember die Bestellung CE-51077 aufgegeben, aber das Paket ist noch nicht angekommen. Laut Sendungsverfolgung liegt es seit drei Tagen im Verteilzentrum in Köln. Können Sie mir bitte sagen, wann es geliefert wird?",
+    "resultado": {
+      "texto": "Buenos días, hice el pedido CE-51077 el 5 de diciembre, pero el paquete aún no ha llegado. Según el registro de seguimiento, lleva tres días en el centro de distribución de Colonia. ¿Podrías decirme cuándo se entregará?",
+      "origen": "de",
+      "confianza_origen": 1.0,
+      "destino": "es",
+      "calidad": {
+        "retrotraduccion": "Guten Morgen, ich habe am 5. Dezember die Bestellung CE-51077 aufgegeben, aber das Paket ist noch nicht angekommen. Laut Sendungsverfolgung liegt es seit drei Tagen im Kölner Vertriebszentrum. Könnten Sie mir sagen, wann es geliefert wird?",
+        "chrf_retrotraduccion": 0.86,
+        "datos_clave": [
+          "CE-51077",
+          "5"
+        ],
+        "datos_perdidos": [],
+        "referencia": "Buenos días: el 5 de diciembre hice el pedido CE-51077, pero el paquete todavía no ha llegado. Según el seguimiento del envío, lleva tres días en el centro de distribución de Colonia. ¿Pueden decirme, por favor, cuándo me lo entregarán?",
+        "chrf_referencia": 0.73
+      }
+    },
+    "superada": true
+  }
+}

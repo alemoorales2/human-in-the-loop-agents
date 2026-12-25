@@ -1,0 +1,30 @@
+{
+  "archivo": "factura_A.png",
+  "analizador": "facturas_proveedores",
+  "campos": {
+    "NumeroFactura": {
+      "valor": "FA-2026-0147",
+      "confianza": 0.953,
+      "origen": "D(1,1293.0006,349.8345,1478.1133,350.5004,1477.9981,382.5396,1292.8853,381.8737)"
+    },
+    "FechaEmision": {
+      "valor": "2026-12-03",
+      "confianza": 0.984,
+      "origen": "D(1,1324.0000,390.0000,1478.0000,390.0000,1478.0000,423.0000,1324.0000,423.0000)"
+    },
+    "NombreProveedor": {
+      "valor": "Suministros Lumen, S.L.",
+      "confianza": 0.922,
+      "origen": "D(1,108.0000,104.0000,623.0000,104.0000,623.0000,147.0000,108.0000,147.0000)"
+    },
+    "ImporteTotal": {
+      "valor": 1510.08,
+      "confianza": 0.924,
+      "origen": "D(1,1288.0000,1032.0000,1462.0000,1032.0000,1462.0000,1068.0000,1288.0000,1068.0000)"
+    }
+  },
+  "validacion": {
+    "estado": "APROBADA",
+    "motivos": []
+  }
+}

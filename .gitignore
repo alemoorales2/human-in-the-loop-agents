@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.claude/
+
+# Created when the projects run against Azure
+estado.json
+*.jsonl
+salida_prueba_*.txt
+flujo_ultimo.json
+multilingual-support/resultados/audio/
+
+# Course material
+*.docx
+*.pdf
+multilingual-support/audio/

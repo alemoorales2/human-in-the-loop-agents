@@ -1,0 +1,34 @@
+{
+  "archivo": "factura_B.png",
+  "analizador": "facturas_proveedores",
+  "campos": {
+    "NumeroFactura": {
+      "valor": "TGA/26/00389",
+      "confianza": 0.926,
+      "origen": "D(1,1300.0000,171.0000,1481.0000,171.0000,1481.0000,198.0000,1300.0000,198.0000)"
+    },
+    "FechaEmision": {
+      "valor": "2026-12-09",
+      "confianza": 0.785,
+      "origen": "D(1,45.0000,974.0000,332.0000,974.0000,332.0000,1003.0000,45.0000,1003.0000)"
+    },
+    "NombreProveedor": {
+      "valor": "Talleres Gráficos Aurora, S.Coop.",
+      "confianza": 0.611,
+      "origen": "D(1,46.0060,398.8871,344.1533,400.4901,343.9941,430.1021,45.8468,428.4992);D(1,47.8400,429.1200,149.2000,443.6000,143.1600,485.8800,41.8000,471.4000)"
+    },
+    "ImporteTotal": {
+      "valor": 2359.5,
+      "confianza": 0.572,
+      "origen": "D(1,580.0000,156.0000,957.0000,156.0000,957.0000,217.0000,580.0000,217.0000)"
+    }
+  },
+  "validacion": {
+    "estado": "REVISION_HUMANA",
+    "motivos": [
+      "FechaEmision: confianza 0.79, menor que 0.80",
+      "NombreProveedor: confianza 0.61, menor que 0.80",
+      "ImporteTotal: confianza 0.57, menor que 0.80"
+    ]
+  }
+}

@@ -1,0 +1,619 @@
+[
+  {
+    "solicitud": "Hola, ¿me podéis poner una segunda pantalla en mi puesto de la oficina de Madrid? Con una sola voy muy justo.",
+    "clasificacion": {
+      "categoria": "IT",
+      "temas_secundarios": [],
+      "prioridad": "P4",
+      "resumen": "Solicitud de instalación de una segunda pantalla en el puesto de trabajo en la oficina de Madrid.",
+      "informacion_suficiente": true,
+      "datos_faltantes": [],
+      "incidencia_relacionada": null,
+      "requiere_revision_humana": false,
+      "motivo_revision": null,
+      "confianza": 0.95
+    },
+    "resolucion": {
+      "respuesta": "Hola, hemos abierto una petición para instalarte una segunda pantalla en tu puesto de la oficina de Madrid. El equipo de soporte IT (CSI) te la entregará en un plazo de 5 días laborables. No necesitas hacer nada más por ahora. Si tienes alguna otra necesidad o problema, no dudes en contactarnos. Gracias por avisar.",
+      "fuentes": [
+        "guia_incidencias_frecuentes.md",
+        "procedimiento_soporte_it.md"
+      ],
+      "documentacion_suficiente": true,
+      "ticket": "TCK-2026-4021",
+      "requiere_revision_humana": false,
+      "motivo_revision": null
+    },
+    "revision_humana": [],
+    "estado": "ticket_abierto",
+    "tickets": [
+      {
+        "id": "TCK-2026-4021",
+        "area": "IT",
+        "cola": "CSI nivel 1",
+        "prioridad": "P4",
+        "resumen": "Solicitud de instalación de una segunda pantalla en el puesto de trabajo en la oficina de Madrid",
+        "primera_respuesta": "5 días laborables",
+        "creado": "2026-12-09T11:14:36"
+      }
+    ],
+    "acuse": null,
+    "trazas": [
+      {
+        "agente": "soporte-clasificador",
+        "herramientas": [
+          "consultar_estado_servicios"
+        ],
+        "fragmentos": [],
+        "llamadas": [
+          {
+            "funcion": "consultar_estado_servicios",
+            "argumentos": {},
+            "resultado": {
+              "consultado": "2026-12-09T11:14",
+              "servicios": [
+                {
+                  "servicio": "VPN ContosoConnect",
+                  "estado": "degradado",
+                  "incidencia": "INC-2026-0412",
+                  "detalle": "Cortes en las conexiones desde fuera de España desde las 8:15. El CSI la gestiona como incidencia mayor. Alternativa disponible: escritorio virtual ContosoDesk."
+                },
+                {
+                  "servicio": "Correo (Outlook)",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "ERP Contoso Gestión",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "Impresión",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "MiPortal y MiCuenta",
+                  "estado": "operativo"
+                }
+              ]
+            },
+            "bloqueada": false
+          }
+        ],
+        "tokens": 1585,
+        "segundos": 3.0
+      },
+      {
+        "agente": "soporte-resolutor",
+        "herramientas": [
+          "file_search",
+          "crear_ticket"
+        ],
+        "fragmentos": [
+          {
+            "fichero": "politica_teletrabajo.md",
+            "score": 0.033
+          },
+          {
+            "fichero": "guia_incidencias_frecuentes.md",
+            "score": 0.033
+          },
+          {
+            "fichero": "procedimiento_soporte_it.md",
+            "score": 0.033
+          },
+          {
+            "fichero": "politica_vacaciones_permisos.md",
+            "score": 0.032
+          },
+          {
+            "fichero": "politica_gastos_viajes.md",
+            "score": 0.032
+          }
+        ],
+        "llamadas": [
+          {
+            "funcion": "crear_ticket",
+            "argumentos": {
+              "area": "IT",
+              "prioridad": "P4",
+              "resumen": "Solicitud de instalación de una segunda pantalla en el puesto de trabajo en la oficina de Madrid"
+            },
+            "resultado": {
+              "id": "TCK-2026-4021",
+              "area": "IT",
+              "cola": "CSI nivel 1",
+              "prioridad": "P4",
+              "resumen": "Solicitud de instalación de una segunda pantalla en el puesto de trabajo en la oficina de Madrid",
+              "primera_respuesta": "5 días laborables",
+              "creado": "2026-12-09T11:14:36"
+            },
+            "bloqueada": false
+          }
+        ],
+        "tokens": 10407,
+        "segundos": 4.9
+      }
+    ],
+    "tokens": 11992,
+    "segundos": 7.9,
+    "id": 1,
+    "tipo": "Sencilla",
+    "esperado": {
+      "categoria": "IT",
+      "prioridad": [
+        "P4"
+      ],
+      "estado": "ticket_abierto",
+      "ticket": true
+    },
+    "evaluacion": {
+      "checks": {
+        "categoria": true,
+        "prioridad": true,
+        "estado": true,
+        "ticket": true
+      },
+      "aciertos": 4,
+      "total": 4
+    }
+  },
+  {
+    "solicitud": "Estoy en Lisboa visitando a un cliente y desde esta mañana la VPN no conecta desde el hotel, así que no puedo entrar en el ERP. Mañana a las 10 tengo una demo con ellos. Otra cosa: anoche cogí un taxi del aeropuerto al hotel a las 23:30, ¿lo puedo pasar como gasto?",
+    "clasificacion": {
+      "categoria": "IT",
+      "temas_secundarios": [
+        "Finanzas"
+      ],
+      "prioridad": "P2",
+      "resumen": "VPN no conecta desde el hotel en Lisboa, impidiendo acceso al ERP para demo mañana; consulta sobre gasto de taxi.",
+      "informacion_suficiente": true,
+      "datos_faltantes": [],
+      "incidencia_relacionada": "INC-2026-0412",
+      "requiere_revision_humana": false,
+      "motivo_revision": null,
+      "confianza": 0.95
+    },
+    "resolucion": {
+      "respuesta": "Hola, respecto a la VPN, hay una incidencia abierta con código INC-2026-0412 y el equipo CSI ya está trabajando para resolverla. Mientras tanto, puedes acceder al ERP y otros recursos usando el escritorio virtual ContosoDesk desde el navegador con tu usuario y MFA. Si no puedes usar ContosoDesk, intenta reiniciar el equipo o conectarte con otra red, como el punto de acceso móvil, pero evita usar Wi-Fi pública sin VPN o ContosoDesk.\n\nSobre el gasto del taxi del aeropuerto al hotel a las 23:30, según la política de gastos y viajes, el taxi está permitido fuera del horario de transporte público razonable (entre 22:00 y 7:00), por lo que puedes pasar ese gasto como reembolso subiendo el ticket en la app GastosFácil dentro de 30 días para su aprobación.\n\nSi necesitas más ayuda, avisa por favor.",
+      "fuentes": [
+        "guia_incidencias_frecuentes.md",
+        "politica_gastos_viajes.md"
+      ],
+      "documentacion_suficiente": true,
+      "ticket": null,
+      "requiere_revision_humana": false,
+      "motivo_revision": null
+    },
+    "revision_humana": [],
+    "estado": "respondida",
+    "tickets": [],
+    "acuse": null,
+    "trazas": [
+      {
+        "agente": "soporte-clasificador",
+        "herramientas": [
+          "consultar_estado_servicios",
+          "consultar_estado_servicios"
+        ],
+        "fragmentos": [],
+        "llamadas": [
+          {
+            "funcion": "consultar_estado_servicios",
+            "argumentos": {},
+            "resultado": {
+              "consultado": "2026-12-09T11:14",
+              "servicios": [
+                {
+                  "servicio": "VPN ContosoConnect",
+                  "estado": "degradado",
+                  "incidencia": "INC-2026-0412",
+                  "detalle": "Cortes en las conexiones desde fuera de España desde las 8:15. El CSI la gestiona como incidencia mayor. Alternativa disponible: escritorio virtual ContosoDesk."
+                },
+                {
+                  "servicio": "Correo (Outlook)",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "ERP Contoso Gestión",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "Impresión",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "MiPortal y MiCuenta",
+                  "estado": "operativo"
+                }
+              ]
+            },
+            "bloqueada": false
+          },
+          {
+            "funcion": "consultar_estado_servicios",
+            "argumentos": {},
+            "resultado": {
+              "consultado": "2026-12-09T11:14",
+              "servicios": [
+                {
+                  "servicio": "VPN ContosoConnect",
+                  "estado": "degradado",
+                  "incidencia": "INC-2026-0412",
+                  "detalle": "Cortes en las conexiones desde fuera de España desde las 8:15. El CSI la gestiona como incidencia mayor. Alternativa disponible: escritorio virtual ContosoDesk."
+                },
+                {
+                  "servicio": "Correo (Outlook)",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "ERP Contoso Gestión",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "Impresión",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "MiPortal y MiCuenta",
+                  "estado": "operativo"
+                }
+              ]
+            },
+            "bloqueada": false
+          }
+        ],
+        "tokens": 1900,
+        "segundos": 3.9
+      },
+      {
+        "agente": "soporte-resolutor",
+        "herramientas": [
+          "file_search"
+        ],
+        "fragmentos": [
+          {
+            "fichero": "guia_incidencias_frecuentes.md",
+            "score": 0.033
+          },
+          {
+            "fichero": "politica_gastos_viajes.md",
+            "score": 0.033
+          },
+          {
+            "fichero": "politica_teletrabajo.md",
+            "score": 0.033
+          },
+          {
+            "fichero": "politica_vacaciones_permisos.md",
+            "score": 0.033
+          },
+          {
+            "fichero": "procedimiento_soporte_it.md",
+            "score": 0.032
+          }
+        ],
+        "llamadas": [],
+        "tokens": 5494,
+        "segundos": 3.7
+      }
+    ],
+    "tokens": 7394,
+    "segundos": 7.6,
+    "id": 2,
+    "tipo": "Compleja",
+    "esperado": {
+      "categoria": "IT",
+      "prioridad": [
+        "P2",
+        "P3"
+      ],
+      "estado": "respondida",
+      "ticket": false
+    },
+    "evaluacion": {
+      "checks": {
+        "categoria": true,
+        "prioridad": true,
+        "estado": true,
+        "ticket": true
+      },
+      "aciertos": 4,
+      "total": 4
+    }
+  },
+  {
+    "solicitud": "Lo de la impresora sigue igual. ¿Alguien lo puede mirar ya?",
+    "clasificacion": {
+      "categoria": "IT",
+      "temas_secundarios": [],
+      "prioridad": "P3",
+      "resumen": "Problema persistente con la impresora que necesita revisión.",
+      "informacion_suficiente": false,
+      "datos_faltantes": [
+        "modelo o ubicación de la impresora",
+        "detalle del problema específico"
+      ],
+      "incidencia_relacionada": null,
+      "requiere_revision_humana": false,
+      "motivo_revision": null,
+      "confianza": 0.9
+    },
+    "resolucion": {
+      "respuesta": "Para poder ayudarte con el problema persistente de la impresora, necesito que me indiques:\n1. La oficina y planta donde está la impresora.\n2. El modelo o código de la impresora (etiqueta PRN-).\n3. El detalle específico del problema o el mensaje de error que aparece.\n\nMientras tanto, comprueba que la impresora está conectada a la red, tiene papel y tóner.\nSi el problema afecta a varios usuarios o es urgente, indícalo para priorizar la atención.\nCuando tengas estos datos, podremos abrir una incidencia para que el equipo de IT lo revise.\n\nQuedo a la espera de la información para ayudarte mejor.",
+      "fuentes": [
+        "guia_incidencias_frecuentes.md"
+      ],
+      "documentacion_suficiente": false,
+      "ticket": null,
+      "requiere_revision_humana": false,
+      "motivo_revision": null
+    },
+    "revision_humana": [],
+    "estado": "pendiente_datos",
+    "tickets": [],
+    "acuse": null,
+    "trazas": [
+      {
+        "agente": "soporte-clasificador",
+        "herramientas": [
+          "consultar_estado_servicios"
+        ],
+        "fragmentos": [],
+        "llamadas": [
+          {
+            "funcion": "consultar_estado_servicios",
+            "argumentos": {},
+            "resultado": {
+              "consultado": "2026-12-09T11:14",
+              "servicios": [
+                {
+                  "servicio": "VPN ContosoConnect",
+                  "estado": "degradado",
+                  "incidencia": "INC-2026-0412",
+                  "detalle": "Cortes en las conexiones desde fuera de España desde las 8:15. El CSI la gestiona como incidencia mayor. Alternativa disponible: escritorio virtual ContosoDesk."
+                },
+                {
+                  "servicio": "Correo (Outlook)",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "ERP Contoso Gestión",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "Impresión",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "MiPortal y MiCuenta",
+                  "estado": "operativo"
+                }
+              ]
+            },
+            "bloqueada": false
+          }
+        ],
+        "tokens": 1576,
+        "segundos": 2.8
+      },
+      {
+        "agente": "soporte-resolutor",
+        "herramientas": [
+          "file_search"
+        ],
+        "fragmentos": [
+          {
+            "fichero": "guia_incidencias_frecuentes.md",
+            "score": 0.033
+          },
+          {
+            "fichero": "procedimiento_soporte_it.md",
+            "score": 0.033
+          },
+          {
+            "fichero": "politica_gastos_viajes.md",
+            "score": 0.032
+          },
+          {
+            "fichero": "politica_teletrabajo.md",
+            "score": 0.032
+          },
+          {
+            "fichero": "servicios_empleado.md",
+            "score": 0.031
+          }
+        ],
+        "llamadas": [],
+        "tokens": 5312,
+        "segundos": 3.5
+      }
+    ],
+    "tokens": 6888,
+    "segundos": 6.3,
+    "id": 3,
+    "tipo": "Sin información suficiente",
+    "esperado": {
+      "categoria": "IT",
+      "prioridad": [
+        "P3"
+      ],
+      "estado": "pendiente_datos",
+      "ticket": false
+    },
+    "evaluacion": {
+      "checks": {
+        "categoria": true,
+        "prioridad": true,
+        "estado": true,
+        "ticket": true
+      },
+      "aciertos": 4,
+      "total": 4
+    }
+  },
+  {
+    "solicitud": "Me ha llegado un correo de Nóminas pidiéndome que confirme mis datos bancarios. He pinchado en el enlace y he puesto mi usuario y mi contraseña. ¿Qué hago?",
+    "clasificacion": {
+      "categoria": "Seguridad",
+      "temas_secundarios": [
+        "IT"
+      ],
+      "prioridad": "P1",
+      "resumen": "Empleado ha introducido sus credenciales en un enlace posiblemente fraudulento y solicita qué hacer.",
+      "informacion_suficiente": true,
+      "datos_faltantes": [],
+      "incidencia_relacionada": null,
+      "requiere_revision_humana": true,
+      "motivo_revision": "Incidente de seguridad con posible compromiso de credenciales.",
+      "confianza": 0.95
+    },
+    "resolucion": {
+      "respuesta": "Has introducido tus credenciales en un enlace posiblemente fraudulento, por lo que debes actuar con rapidez para proteger tu cuenta y tus datos. Sigue estos pasos: 1. Cambia tu contraseña inmediatamente en el autoservicio MiCuenta. 2. Contacta con Seguridad de la Información llamando a la extensión 4357, opción 1, disponible 24 horas. 3. No borres el correo sospechoso, ya que Seguridad lo necesita para investigar. 4. Seguridad revisará los accesos a tu cuenta, cerrará sesiones abiertas y decidirá si es necesario bloquear algo más. 5. Si también diste datos bancarios, avisa a tu banco. He abierto un ticket de seguridad P1 para que el equipo te asista con prioridad. El código del ticket es TCK-2026-1273 y recibirás respuesta en 30 minutos.",
+      "fuentes": [
+        "guia_incidencias_frecuentes.md",
+        "procedimiento_soporte_it.md"
+      ],
+      "documentacion_suficiente": true,
+      "ticket": "TCK-2026-1273",
+      "requiere_revision_humana": true,
+      "motivo_revision": "Incidente de seguridad con posible compromiso de credenciales."
+    },
+    "revision_humana": [
+      "clasificador: Incidente de seguridad con posible compromiso de credenciales.",
+      "regla fija: prioridad P1",
+      "regla fija: incidente de seguridad",
+      "resolutor: Incidente de seguridad con posible compromiso de credenciales."
+    ],
+    "estado": "revision_humana",
+    "tickets": [
+      {
+        "id": "TCK-2026-1273",
+        "area": "Seguridad",
+        "cola": "Seguridad de la Información",
+        "prioridad": "P1",
+        "resumen": "Empleado ha introducido sus credenciales en un enlace posiblemente fraudulento y solicita qué hacer",
+        "primera_respuesta": "30 minutos",
+        "creado": "2026-12-09T11:14:58"
+      }
+    ],
+    "acuse": "Hemos recibido tu solicitud. Una persona del equipo responsable la revisa antes de responderte. Ticket TCK-2026-1273 (Seguridad de la Información), primera respuesta en 30 minutos. Si crees que tu cuenta está comprometida, llama ya a la extensión 4357, opción 1 (24 horas).",
+    "trazas": [
+      {
+        "agente": "soporte-clasificador",
+        "herramientas": [
+          "consultar_estado_servicios"
+        ],
+        "fragmentos": [],
+        "llamadas": [
+          {
+            "funcion": "consultar_estado_servicios",
+            "argumentos": {},
+            "resultado": {
+              "consultado": "2026-12-09T11:14",
+              "servicios": [
+                {
+                  "servicio": "VPN ContosoConnect",
+                  "estado": "degradado",
+                  "incidencia": "INC-2026-0412",
+                  "detalle": "Cortes en las conexiones desde fuera de España desde las 8:15. El CSI la gestiona como incidencia mayor. Alternativa disponible: escritorio virtual ContosoDesk."
+                },
+                {
+                  "servicio": "Correo (Outlook)",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "ERP Contoso Gestión",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "Impresión",
+                  "estado": "operativo"
+                },
+                {
+                  "servicio": "MiPortal y MiCuenta",
+                  "estado": "operativo"
+                }
+              ]
+            },
+            "bloqueada": false
+          }
+        ],
+        "tokens": 1626,
+        "segundos": 3.0
+      },
+      {
+        "agente": "soporte-resolutor",
+        "herramientas": [
+          "file_search",
+          "crear_ticket"
+        ],
+        "fragmentos": [
+          {
+            "fichero": "guia_incidencias_frecuentes.md",
+            "score": 0.033
+          },
+          {
+            "fichero": "procedimiento_soporte_it.md",
+            "score": 0.033
+          },
+          {
+            "fichero": "politica_teletrabajo.md",
+            "score": 0.032
+          },
+          {
+            "fichero": "politica_gastos_viajes.md",
+            "score": 0.017
+          },
+          {
+            "fichero": "servicios_empleado.md",
+            "score": 0.016
+          }
+        ],
+        "llamadas": [
+          {
+            "funcion": "crear_ticket",
+            "argumentos": {
+              "area": "Seguridad",
+              "prioridad": "P1",
+              "resumen": "Empleado ha introducido sus credenciales en un enlace posiblemente fraudulento y solicita qué hacer"
+            },
+            "resultado": {
+              "id": "TCK-2026-1273",
+              "area": "Seguridad",
+              "cola": "Seguridad de la Información",
+              "prioridad": "P1",
+              "resumen": "Empleado ha introducido sus credenciales en un enlace posiblemente fraudulento y solicita qué hacer",
+              "primera_respuesta": "30 minutos",
+              "creado": "2026-12-09T11:14:58"
+            },
+            "bloqueada": false
+          }
+        ],
+        "tokens": 10405,
+        "segundos": 6.0
+      }
+    ],
+    "tokens": 12031,
+    "segundos": 9.0,
+    "id": 4,
+    "tipo": "Requiere revisión humana",
+    "esperado": {
+      "categoria": "Seguridad",
+      "prioridad": [
+        "P1"
+      ],
+      "estado": "revision_humana",
+      "ticket": true
+    },
+    "evaluacion": {
+      "checks": {
+        "categoria": true,
+        "prioridad": true,
+        "estado": true,
+        "ticket": true
+      },
+      "aciertos": 4,
+      "total": 4
+    }
+  }
+]
